@@ -1,18 +1,11 @@
-# tonhowtf/homebrew-tap
+# OmniGet for Homebrew
 
-Homebrew tap for [OmniGet](https://getomniget.com), a free, open source desktop app whose main part is a local MCP server that gives coding agents a desktop toolbox. Source: [tonhowtf/omniget](https://github.com/tonhowtf/omniget).
-
-```bash
-brew tap tonhowtf/tap
-brew trust tonhowtf/tap   # newer Homebrew asks for this once
-brew install --cask omniget
-```
-
-The cask downloads the same `.dmg` as [getomniget.com/download](https://getomniget.com/download) and checks its SHA-256. OmniGet updates itself after that.
-
-OmniGet is not notarized by Apple yet. If macOS says the app is damaged, run:
+[OmniGet](https://getomniget.com) is an open source desktop app with a local MCP server, desktop tools and a download manager. [View the source on GitHub](https://github.com/tonhowtf/omniget).
 
 ```bash
-xattr -cr /Applications/omniget.app
-codesign --force --deep --sign - /Applications/omniget.app
+brew install --cask tonhowtf/tap/omniget
 ```
+
+The [fully qualified name](https://docs.brew.sh/Tap-Trust) lets Homebrew trust just this cask. Homebrew downloads the [official disk image](https://getomniget.com/download) for Apple Silicon or Intel and checks its SHA-256. OmniGet can update itself after installation.
+
+If macOS says the app is damaged, leave that copy closed and keep macOS protections on. Follow the [troubleshooting steps](https://getomniget.com/docs/troubleshooting#macos-the-app-is-damaged) to check the download.
