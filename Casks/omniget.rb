@@ -1,9 +1,9 @@
 cask "omniget" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.0.4"
-  sha256 arm:   "422bdcc1a7791f6c313f0c783c8c11745fc4aa009639f420d4ae0fdec1e7d412",
-         intel: "fb7bdce9fcf55e52b5256e9e1496d31ce87d3db4ec6d5b92101d8dccd97aeb0c"
+  version "1.0.5"
+  sha256 arm:   "90982c46f0ace1203f3652396deca218c53a0bdf9d16290d10a1a2c7f6dd82b2",
+         intel: "8c7943f2ca41facd7ec8596e222e3cb6ba6ca9c8dd40afc98f60b2d3dc5b9d5c"
 
   url "https://getomniget.com/dl/v#{version}/omniget_#{version}_#{arch}.dmg"
   name "OmniGet"
